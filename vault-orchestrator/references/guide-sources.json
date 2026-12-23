@@ -1,0 +1,177 @@
+{
+  "guide": "GUIDE_MD",
+  "version": "6.0",
+  "sha256": "b58ce0ac729e75ede4540da8373c585f526ddb44fa0478c22b27d1d1fe9fbe42",
+  "hash_rule": "sha256(raw bytes)",
+  "block_rule": "sha256 of block lines joined by LF plus one trailing LF",
+  "files": {
+    "kit_model_fetch.py": {
+      "section": "2.3",
+      "sha256": "275b2e71df6071332488f9bb1e0ce7d6aa8181c54eb5f94b59f89bf23ceed930"
+    },
+    "kit_extract.py": {
+      "section": "2.4",
+      "sha256": "e5bdfd6c4883cd18cbf5e68c18d5759019cc78155efec81352980aaf51cb2705"
+    },
+    "embed_server.py": {
+      "section": "3.5",
+      "sha256": "a72b278fee3ac5e074f8d4c89c3b67cb35df0c3aa890de5d01f262a380d13fb2"
+    },
+    "vault_embed.py": {
+      "section": "3.5",
+      "sha256": "5ed35be64212c5c31c07b2060dea6654b2e79d4ae1401bcaf9eeddeb091a7850"
+    },
+    "test_vector.py": {
+      "section": "3.5",
+      "sha256": "3f52feec95a9960682005768f3ad48cad946cf9a79e2077f11459aba8039d867"
+    },
+    "start-embed-service.cmd": {
+      "section": "3.5",
+      "sha256": "cc91047ac90acdf04a2853e366cc33d8d7ab015ae15813497304782e7f5bb665"
+    },
+    "embed-service-silent.vbs": {
+      "section": "3.5",
+      "sha256": "9dfab35c7025f10aac5de256d434224242efb078d6af09b8a0a2dce783b02895"
+    },
+    "register-embed-task.cmd": {
+      "section": "3.5",
+      "sha256": "3fb1fb00f4e9c8f73427b4d458628db811c794cc2bcc8f95e5c746f5e03a7786"
+    },
+    "cases.json": {
+      "section": "4.9",
+      "sha256": "b8f5872d45fbe63e2243450d6bd91c6a0a72c304757bbcba2b6f33d5fcc12f22"
+    },
+    "retrieval_bench.py": {
+      "section": "4.9",
+      "sha256": "7c91c30e24eaff9457ce05914bf4a7edd9e1e074f4579abbe9984e7ff7a5d6c0"
+    },
+    "rerank_server.py": {
+      "section": "4.10",
+      "sha256": "16611a37a558f8619d57fe500ee23279c18b9a17588201184de591d657b464e0"
+    },
+    "memorysql_migrate.py": {
+      "section": "5.4",
+      "sha256": "9f12e1c3dde945c6a3939e3ec644c0fa3fac31227b8f715f6c6adfd8fd728640"
+    },
+    "memorysql_test.py": {
+      "section": "5.5",
+      "sha256": "59686de99132a49fb81a454d77a0889515cd7a9aad18b593aef7d6fc5b027955"
+    },
+    "memorysql_fix.py": {
+      "section": "5.8",
+      "sha256": "c822da77b04177f1f5d7c910aac9ae3be671716dbc34129d723b70780cd7111b"
+    },
+    "everos_archive.py": {
+      "section": "6.7",
+      "sha256": "57e1b7091ddea124af4437734ce6205bf353cb80b781ba3be9cc9d43a18a86bc"
+    },
+    "vault_compile_gate.py": {
+      "section": "7.7.1",
+      "sha256": "2a569e1bcc10a4fc150c0bd16fbd8e8cebb3474122720fa3f520ea0b5112c763"
+    },
+    "obsidian_writer.py": {
+      "section": "7.7.2",
+      "sha256": "41e230ad99d64f5133886a48f3815732b22797e60d6a5385b839143119c92eaf"
+    },
+    "knowledge_graph_check.py": {
+      "section": "7.7.3",
+      "sha256": "97349ff891edcee07a009959929573881d717fb4ec414e57a1ba784ac0eebef9"
+    },
+    "domain_health_eval.py": {
+      "section": "7.7.4",
+      "sha256": "6e60f992c2ce13df9cbc452ea4d7883f49d056ef74726551c7f6c543e7870673"
+    },
+    "export_docs_to_vault.py": {
+      "section": "7.7.5",
+      "sha256": "aba3395e96b3097964c65b47c5f5c7a82b2e6ce01cdae26e8f97e0ff99f54d28"
+    },
+    "vault_index_sync.py": {
+      "section": "7.7.6",
+      "sha256": "e51f5a1f0114474ac327ce330f7f6c9144e33c03d0c2c9604c1494073b65d31f"
+    },
+    "pi_sync.py": {
+      "section": "7.7.7",
+      "sha256": "c87b98d728d99ade22d26d7cd55d517e1f8dd380ab326972a5d5eab18ff79e3c"
+    },
+    "vault_orchestrator.txt": {
+      "section": "7.9",
+      "sha256": "e9ac4c396bc2970e9011b2ec117d9e52dab89168d083d4cb60a9d08c7a1ad11c"
+    },
+    "install_vault_orchestrator.py": {
+      "section": "7.9",
+      "sha256": "a11f4ecf1152485e24498f25a597d3fcde095c4394083c62edda067e7c3f76db"
+    },
+    "verify_guide_sources.py": {
+      "section": "7.9",
+      "sha256": "5be8c51412dfd388c541ec72405fb5046ddb11cef513f68088a2ffdcb904b7d5"
+    },
+    "preflight_env.py": {
+      "section": "8.4.1",
+      "sha256": "16b20a6de678067db0f683b30dbb6b3e54dd116d36f1b8cab0d658d6506832b0"
+    },
+    "ecc_feed_pi_sessions.py": {
+      "section": "8.4.2",
+      "sha256": "86e969fbdbcfc76ed516cdae5535e9de2f4f9c648e99a8a93e95684b859db289"
+    },
+    "ecc_feed_daily_log.py": {
+      "section": "8.4.3",
+      "sha256": "4f60b0c62ae66f0d006d73d224d410a9ffbfd08a1b331d490352342094c112b0"
+    },
+    "vault_autoidx_guard.py": {
+      "section": "8.4.4",
+      "sha256": "571c0e58f86ef07eb386a319c27ca92d139bcacf68d1afc4cb4fcb5c750e9f79"
+    },
+    "register_daily_tasks.ps1": {
+      "section": "8.4.5",
+      "sha256": "4c7505cf2bf2bb4a5d1c75453c8debdc125466f5b62abed9e09db96053474cdb"
+    },
+    "selftest_daily_pipeline.py": {
+      "section": "8.4.6",
+      "sha256": "988e4c86e016832995fd88579661e425347f5f6b9d6998dd13bcfa6329cf6f35"
+    },
+    "aggregate.py": {
+      "section": "8.99.1",
+      "sha256": "4488e57693ffd2d2464f07eca25b86cfd7ad153e986608a40f23616745d7507e"
+    },
+    "vault_portable_backup.py": {
+      "section": "9.2",
+      "sha256": "ccd442ffeeaaa97adf00b451514fe0f7133a827e64c28d19a10dea7e67194b17"
+    },
+    "vault_portable_restore.py": {
+      "section": "9.4",
+      "sha256": "da03c577fa4a39e6332e36603f6ec7626d558b5863b75957278c72bb8cfddbf2"
+    },
+    "memorysql_portable.py": {
+      "section": "9.5",
+      "sha256": "1bb83c13b3c3fc640086dc6169b24a4199e49d3b43c570c94eecc69f81b08f86"
+    },
+    "kit_verify.py": {
+      "section": "9.7",
+      "sha256": "9874599bf842e779f5edc09801fcebf4365b80d213c292bf6cd7f0ffa3b0182c"
+    },
+    "local_inference_server.py": {
+      "section": "9.9",
+      "sha256": "97122e78dddeafc6ae94a835778b04a1ed9963cd49c693c7d241450796629f7b"
+    },
+    "import_markdown_to_knowledge.py": {
+      "section": "9.9",
+      "sha256": "ea039b793e1af05bc94cc4ad61ddb3e648de37bbe81fd01d901461db75cb6b2e"
+    },
+    "query_knowledge.py": {
+      "section": "9.9",
+      "sha256": "ce02b84c72640898c635ab015481b695f511bf2a773830a55b9281da4b3c2b44"
+    },
+    "selftest.py": {
+      "section": "9.9",
+      "sha256": "0d4be3d5a1527711f98549b2e8111100bcc68daae00b69b516fd0aa69817039b"
+    },
+    "measure_rerank_latency.py": {
+      "section": "9.9",
+      "sha256": "3dd5667567038d5f6ea38c8907aa36bcd1c5ac2a4d41aa61bcd019496538329b"
+    },
+    "probe_agent_cases.py": {
+      "section": "9.9",
+      "sha256": "35dff0f51e83c3d8f14cfacf0af233c90f399363fcb738eea39903d970a6419e"
+    }
+  }
+}
